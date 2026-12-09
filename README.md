@@ -1,86 +1,85 @@
-Act as a world-class UI/UX designer and GitHub profile specialist.
+ 
+<div align="center">
 
-Create an exceptionally professional, modern, aesthetic and interactive GitHub Profile README.md for me.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Niraj+Kumar+%F0%9F%91%8B;Aspiring+Full+Stack+Developer;Building+Ideas+Into+Reality" />
 
-**My Details:**
-- Name: Niraj Kumar
-- GitHub Username: nk634267-sudo
-- Role: Computer Science Student | Aspiring Full Stack Developer
-- Interests: Web Development, C++, Python, Problem Solving and AI.
+### Computer Science Student | Developer | Tech Explorer
 
-**DESIGN DIRECTION:**
-Create a premium futuristic developer aesthetic with:
-- Deep black / charcoal background aesthetic.
-- Electric blue, violet and cyan accent colors.
-- Glassmorphism-inspired visual elements.
-- Minimal, clean typography.
-- Modern dashboard-style layout.
-- Smooth animated visual elements using GIFs and SVGs.
-- Professional and sophisticated appearance.
+<p>
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-58A6FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Learning-Always-8957E5?style=for-the-badge"/>
+</p>
 
-**PROFILE SECTIONS:**
+<a href="https://github.com/nk634267-sudo">
+  <img src="https://komarev.com/ghpvc/?username=nk634267-sudo&label=PROFILE+VIEWS&color=58A6FF&style=flat-square"/>
+</a>
 
-1. HERO SECTION
-- Attractive animated typing introduction.
-- My name and developer tagline.
-- Professional profile banner.
-- Social media and GitHub badges.
+</div>
 
-2. ABOUT ME
-- Short professional introduction.
-- Current learning interests.
-- Developer goals.
-- What I am currently building.
+---
 
-3. TECH STACK
-- Attractive technology icons.
-- Programming languages.
-- Frontend and backend technologies.
-- Developer tools.
+## 👨‍💻 About Me
 
-4. GITHUB ANALYTICS
-- GitHub statistics card.
-- Most-used languages.
-- Contribution streak.
-- Contribution activity graph.
+- 🎓 Computer Science student.
+- 💻 Interested in Full Stack Development.
+- 🌱 Currently improving my programming and problem-solving skills.
+- 🚀 Building projects and exploring new technologies.
+- 🎯 Goal: Become a skilled software developer.
 
-5. FEATURED PROJECTS
-- Attractive project showcase.
-- Project descriptions.
-- Technology badges.
-- Repository links.
+## ⚡ Tech Stack
 
-6. ACHIEVEMENTS
-- GitHub achievements.
-- Contribution milestones.
+<div align="center">
 
-7. CONNECT WITH ME
-- GitHub profile.
-- LinkedIn.
-- Email (only if supplied).
+<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,react,nodejs,express,mongodb,git,github,vscode&theme=dark" />
 
-8. FOOTER
-- Animated thank-you message.
-- Profile visitor counter.
-- Clean closing design.
+</div>
 
-**TECHNICAL REQUIREMENTS:**
-- Generate complete, valid GitHub-flavored Markdown.
-- Use supported HTML only where necessary.
-- All image URLs must be placed directly inside HTML src attributes.
-- Never convert HTML tags into escaped text.
-- Do not put Markdown links inside HTML image src attributes.
-- Use dynamic GitHub statistics services.
-- Ensure images are responsive.
-- Avoid broken image links and unnecessary decorations.
-- Do not invent achievements, skills, repositories or social links.
-- Use my actual GitHub username: nk634267-sudo everywhere.
-- Make the README compatible with GitHub rendering.
+## 📈 GitHub Analytics
 
-**FINAL OUTPUT:**
-1. Complete ready-to-paste README.md.
-2. A list of external services used.
-3. Step-by-step GitHub setup instructions.
-4. Explain how to customize the profile later.
+<div align="center">
 
-Make the result look like a premium developer portfolio, not a basic student GitHub profile. Prioritize visual quality, originality, readability and functionality.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nk634267-sudo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nk634267-sudo&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=nk634267-sudo&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| HabitTwin | Habit tracking and analytics |
+| Hostel Grievance Portal | Student complaint management |
+| AI Learning Assistant | AI-powered study assistant concept |
+
+## 📊 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nk634267-sudo&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/nk634267-sudo">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+**Keep Learning. Keep Building. Keep Growing.**
+
+</div>
