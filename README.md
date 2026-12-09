@@ -1,105 +1,86 @@
-  <div align="center">
+Act as a world-class UI/UX designer and GitHub profile specialist.
 
-# 🔴 STARK INDUSTRIES
+Create an exceptionally professional, modern, aesthetic and interactive GitHub Profile README.md for me.
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2500&pause=800&color=FF3B30&center=true&vCenter=true&width=600&lines=J.A.R.V.I.S.+SYSTEM+INITIALIZED;WELCOME+TO+MY+GITHUB;GENIUS.+BUILDER.+DEVELOPER.;I+AM+IRON+MAN." />
+**My Details:**
+- Name: Niraj Kumar
+- GitHub Username: nk634267-sudo
+- Role: Computer Science Student | Aspiring Full Stack Developer
+- Interests: Web Development, C++, Python, Problem Solving and AI.
 
-### NIRAJ KUMAR
+**DESIGN DIRECTION:**
+Create a premium futuristic developer aesthetic with:
+- Deep black / charcoal background aesthetic.
+- Electric blue, violet and cyan accent colors.
+- Glassmorphism-inspired visual elements.
+- Minimal, clean typography.
+- Modern dashboard-style layout.
+- Smooth animated visual elements using GIFs and SVGs.
+- Professional and sophisticated appearance.
 
-**Computer Science Student | Developer | Innovator**
+**PROFILE SECTIONS:**
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-success?style=for-the-badge" />
-<img src="https://img.shields.io/badge/STARK_INDUSTRIES-CLASSIFIED-red?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ARC_REACTOR-ACTIVE-yellow?style=for-the-badge" />
+1. HERO SECTION
+- Attractive animated typing introduction.
+- My name and developer tagline.
+- Professional profile banner.
+- Social media and GitHub badges.
 
-</div>
+2. ABOUT ME
+- Short professional introduction.
+- Current learning interests.
+- Developer goals.
+- What I am currently building.
 
----
+3. TECH STACK
+- Attractive technology icons.
+- Programming languages.
+- Frontend and backend technologies.
+- Developer tools.
 
-## ⚡ J.A.R.V.I.S. INTERFACE
+4. GITHUB ANALYTICS
+- GitHub statistics card.
+- Most-used languages.
+- Contribution streak.
+- Contribution activity graph.
 
-```text
-> Initializing Stark Industries system...
-> Scanning developer profile...
-> Loading technical arsenal...
-> Access granted.
-> Welcome back, Mr. Stark.
-```
+5. FEATURED PROJECTS
+- Attractive project showcase.
+- Project descriptions.
+- Technology badges.
+- Repository links.
 
-## 🧠 ABOUT THE DEVELOPER
+6. ACHIEVEMENTS
+- GitHub achievements.
+- Contribution milestones.
 
-- 👨‍💻 I'm Niraj Kumar.
-- 🎓 Computer Science Student.
-- 🚀 Interested in Full Stack Development.
-- 💡 Building projects and learning new technologies.
-- ⚡ Always exploring something innovative.
+7. CONNECT WITH ME
+- GitHub profile.
+- LinkedIn.
+- Email (only if supplied).
 
-## 🛠️ TECHNOLOGY ARSENAL
+8. FOOTER
+- Animated thank-you message.
+- Profile visitor counter.
+- Clean closing design.
 
-<div align="center">
+**TECHNICAL REQUIREMENTS:**
+- Generate complete, valid GitHub-flavored Markdown.
+- Use supported HTML only where necessary.
+- All image URLs must be placed directly inside HTML src attributes.
+- Never convert HTML tags into escaped text.
+- Do not put Markdown links inside HTML image src attributes.
+- Use dynamic GitHub statistics services.
+- Ensure images are responsive.
+- Avoid broken image links and unnecessary decorations.
+- Do not invent achievements, skills, repositories or social links.
+- Use my actual GitHub username: nk634267-sudo everywhere.
+- Make the README compatible with GitHub rendering.
 
-<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,react,nodejs,express,mongodb,git,github,vscode&theme=dark" />
+**FINAL OUTPUT:**
+1. Complete ready-to-paste README.md.
+2. A list of external services used.
+3. Step-by-step GitHub setup instructions.
+4. Explain how to customize the profile later.
 
-</div>
-
----
-
-## 📊 STARK SYSTEM ANALYTICS
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=nk634267-sudo&show_icons=true&theme=dark&bg_color=0D1117&title_color=FF3B30&icon_color=FFD700&text_color=FFFFFF&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nk634267-sudo&layout=compact&theme=dark&bg_color=0D1117&title_color=FFD700&text_color=FFFFFF&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=nk634267-sudo&theme=dark&background=0D1117&ring=FF3B30&fire=FFD700&currStreakLabel=FFD700&hide_border=true" />
-
-</div>
-
----
-
-## 🚀 PROJECTS
-
-| Project | Description |
-|---|---|
-| HabitTwin | Habit tracking and analytics |
-| Hostel Grievance Portal | College complaint management |
-| AI Learning Assistant | AI-powered learning concept |
-
----
-
-## 🏆 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nk634267-sudo&bg_color=0D1117&color=FFD700&line=FF3B30&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 📡 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/nk634267-sudo">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/J.A.R.V.I.S.-ALL_SYSTEMS_OPERATIONAL-red?style=for-the-badge" />
-
-### "Sometimes you gotta run before you can walk."
-
-**— Tony Stark**
-
-⚡ POWERED BY STARK TECHNOLOGY ⚡
-
-</div>
+Make the result look like a premium developer portfolio, not a basic student GitHub profile. Prioritize visual quality, originality, readability and functionality.
